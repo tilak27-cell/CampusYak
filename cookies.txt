@@ -1,0 +1,5 @@
+# HTTrack Website Copier Cookie File
+# This file format is compatible with Netscape cookies
+.supabase.co	TRUE	/	FALSE	1999999999	__cf_bm	qUSR3uRODtWyIuncFAtlmNbMOeiuAIBOFNzo7uJxYiw-1757249271-1.0.1.1-hsEV9mdZuhbrfMkyWtp0K9PgWMjNEcEbJcRokNCF1_tmaWlk4mjj9PrGgDSl69gW_tCkYkZNNQv674TtPZ._A2OGWnlpIUUs_Wz6mO2KASA
+qtrypzzcjebvfcihiynt.supabase.co	TRUE	/	FALSE	1999999999	SameSite	None
+
